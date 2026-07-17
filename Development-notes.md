@@ -11,6 +11,7 @@
     Refactor everything to do with inequalities and intervals, probably delete Luna.
 
 4. … probably some more refactoring necessary …
+    - Iso:  add one ore two levels explaining concept of "equivalence"
 
 5. New planets in the order described in the table below.
 
@@ -30,14 +31,14 @@ See folder Levels_inactive/v2
 |                                 |                            |                                |
 | **Linear Algebra**              |                            |                                |
 | Step                            | 2nd review                 | ?exists: mushrooms with flags? |
-| MatrixSpan                      | draft; needs to be updated |                                |
+| MatrixSpan                      | draft; needs Hints         |                                |
 |                                 |                            |                                |
 | **Quotients**                   |                            |                                |
-| ++ SymmSquare                   | draft; TODO: L08           |                                |
-| ?  Quotient: Finset/iso = Nat   | --                         |                                |
+| ++ SymmSquare                   | early draft                |                                |
+| ?  Quotient: Finset/iso = Nat   | very early                 |                                |
 |                                 |                            |                                |
 | **General**                     |                            |                                |
-| +  RealUncountable              | draft solution             |                                |
+| +  RealUncountable              | 1st review                 |                                |
 |                                 |                            |                                |
 | **Possible future versions:**   |                            |                                |
 | +? FibresCard2                  | full solution              |                                |
