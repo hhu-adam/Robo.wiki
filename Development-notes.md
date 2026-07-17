@@ -14,21 +14,22 @@
 
 5. New planets in the order described in the table below.
 
-
 ### New planets
+
+1st review, add Hints, 2nd review, add Branches, 3rd review
 
 See folder Levels_inactive/v2
 
 | name/content                    | status                     | picture                        |
 | :------------------------------ | -------------------------- | ------------------------------ |
 | **Analysis**                    |                            |                                |
-| Shade (continuity)              | draft                      |                                |
-| Slope (derivative)              | draft                      | exists: snail on pipe          |
-| Cartan (filters)                |                            |                                |
-| Smooth_take-off [^1]            |                            |                                |
+| Shade (continuity)              | 2nd review                 |                                |
+| Slope (derivative)              | 2nd review                 | exists: snail on pipe          |
+| Cartan (filters)                | 2nd review                 |                                |
+| Smooth_take-off [^1]            | Boss WIP                   |                                |
 |                                 |                            |                                |
 | **Linear Algebra**              |                            |                                |
-| Step                            | draft                      | ?exists: mushrooms with flags? |
+| Step                            | 2nd review                 | ?exists: mushrooms with flags? |
 | MatrixSpan                      | draft; needs to be updated |                                |
 |                                 |                            |                                |
 | **Quotients**                   |                            |                                |
@@ -54,3 +55,7 @@ See folder Levels_inactive/v2
 |                                 |                            |                                |
 
 [^1]: [Smooth take-off](https://en.wikipedia.org/wiki/Non-analytic_smooth_function#An_example_function)
+
+### Other things to do
+
+- simplify `Metadata/Induction.lean`:  probably only need a macro to read "induction" as "induction'" now that we have `DelaboratorNatSucc.lean`.
