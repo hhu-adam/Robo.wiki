@@ -22,13 +22,14 @@ See folder Levels_inactive/v2
 | name/content                    | status                     | picture                        |
 | :------------------------------ | -------------------------- | ------------------------------ |
 | **Analysis**                    |                            |                                |
-| + light and shadow (continuity) | draft                      |                                |
-| + Slope (derivative)            | draft                      | exists: snail on pipe          |
-| o Smooth_take-off [^1]          |                            |                                |
+| Shade (continuity)              | draft                      |                                |
+| Slope (derivative)              | draft                      | exists: snail on pipe          |
+| Cartan (filters)                |                            |                                |
+| Smooth_take-off [^1]            |                            |                                |
 |                                 |                            |                                |
 | **Linear Algebra**              |                            |                                |
-| +  Step                         | draft                      | ?exists: mushrooms with flags? |
-| +  MatrixSpan                   | draft; needs to be updated |                                |
+| Step                            | draft                      | ?exists: mushrooms with flags? |
+| MatrixSpan                      | draft; needs to be updated |                                |
 |                                 |                            |                                |
 | **Quotients**                   |                            |                                |
 | ++ SymmSquare                   | draft; TODO: L08           |                                |
