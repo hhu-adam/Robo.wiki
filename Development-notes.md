@@ -27,7 +27,7 @@ See folder Levels_inactive/v2
 | **Analysis**                    |                            |                                |
 | Aquarium (bonuds & suprema)     | done                       |                                |
 | Shade (continuity)              | done                       |                                |
-| Slope (derivative)              | 3rd review                 | exists: snail on pipe          |
+| Slope (derivative)              | done                       | exists: snail on pipe          |
 | Cartan (filters)                | 2nd review                 |                                |
 | Smooth_take-off [^1]            | Boss WIP                   |                                |
 |                                 |                            |                                |
