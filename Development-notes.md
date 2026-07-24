@@ -17,15 +17,17 @@
 
 ### New planets
 
-1st review, add Hints, 2nd review, add Branches, 3rd review
+1st review, add Hints, 2nd review, add Branches, 3rd review … done.  
+(Next: add story, test with students, add translations …)
 
 See folder Levels_inactive/v2
 
 | name/content                    | status                     | picture                        |
 | :------------------------------ | -------------------------- | ------------------------------ |
 | **Analysis**                    |                            |                                |
-| Shade (continuity)              | 2nd review                 |                                |
-| Slope (derivative)              | 2nd review                 | exists: snail on pipe          |
+| Aquarium (bonuds & suprema)     | done                       |                                |
+| Shade (continuity)              | done                       |                                |
+| Slope (derivative)              | 3rd review                 | exists: snail on pipe          |
 | Cartan (filters)                | 2nd review                 |                                |
 | Smooth_take-off [^1]            | Boss WIP                   |                                |
 |                                 |                            |                                |
