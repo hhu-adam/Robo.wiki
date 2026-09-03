@@ -32,12 +32,13 @@ See folder Levels_inactive/v2
 | Smooth_take-off [^1]            | ready for 1st review       |                                |
 |                                 |                            |                                |
 | **Linear Algebra**              |                            |                                |
-| Step                            | 2nd review                 | ?exists: mushrooms with flags? |
+| Hamel (bump functions l.i.)     |
+| Terrace (step functions l.i.)   | 2nd review                 | ?exists: mushrooms with flags? |
 | MatrixSpan                      | ready for 1st review       |                                |
 |                                 |                            |                                |
 | **Quotients**                   |                            |                                |
-| ++ SymmSquare                   | ready for 1st review       |                                |
-| ?  Quotient: Finset/iso = Nat   | ready for 1st review       |                                |
+| SymmSquare                      | ready for 1st review       |                                |
+| Quotient: Finset/iso = Nat      | ready for 1st review       |                                |
 |                                 |                            |                                |
 | **General**                     |                            |                                |
 | +  RealUncountable              | ready for 1st review       |                                |
