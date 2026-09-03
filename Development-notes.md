@@ -29,21 +29,21 @@ See folder Levels_inactive/v2
 | Shade (continuity)              | done                       |                                |
 | Slope (derivative)              | done                       | exists: snail on pipe          |
 | Cartan (filters)                | done                       |                                |
-| Smooth_take-off [^1]            | Boss WIP                   |                                |
+| Smooth_take-off [^1]            | ready for 1st review       |                                |
 |                                 |                            |                                |
 | **Linear Algebra**              |                            |                                |
 | Step                            | 2nd review                 | ?exists: mushrooms with flags? |
-| MatrixSpan                      | draft; needs Hints         |                                |
+| MatrixSpan                      | ready for 1st review       |                                |
 |                                 |                            |                                |
 | **Quotients**                   |                            |                                |
-| ++ SymmSquare                   | early draft                |                                |
-| ?  Quotient: Finset/iso = Nat   | very early                 |                                |
+| ++ SymmSquare                   | ready for 1st review       |                                |
+| ?  Quotient: Finset/iso = Nat   | ready for 1st review       |                                |
 |                                 |                            |                                |
 | **General**                     |                            |                                |
-| +  RealUncountable              | 1st review                 |                                |
+| +  RealUncountable              | ready for 1st review       |                                |
 |                                 |                            |                                |
 | **Possible future versions:**   |                            |                                |
-| +? FibresCard2                  | full solution              |                                |
+| +? FibresCard2                  | WIP (Hint and Branch)      |                                |
 | Continuity                      |                            |                                |
 | Epsilon-Delta-Differentiability |                            | exists: ants                   |
 | Differentiability               |                            | exists: snail                  |
@@ -61,4 +61,5 @@ See folder Levels_inactive/v2
 
 ### Other things to do
 
-- simplify `Metadata/Induction.lean`:  probably only need a macro to read "induction" as "induction'" now that we have `DelaboratorNatSucc.lean`.
+- (ready for 1st review) simplify `Metadata/Induction.lean`:  probably only need a macro to read "induction" as "induction'" now that we have `DelaboratorNatSucc.lean`.
+- (ready for 1st review) Iso:  add one ore two levels explaining concept of "equivalence"
