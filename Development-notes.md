@@ -1,38 +1,33 @@
-# Todo (in order of priorty)
-
-1. DONE Custom grind  
-
-2. DONE   
-    Decide where to introduce grind in game.
-    Keep tauto, ring, decide … .
-    Don't keep linarith, omega.
-
-3. DONE   
-    Refactor everything to do with inequalities and intervals, probably delete Luna.
-
-4. … probably some more refactoring necessary …
-    - Iso:  add one ore two levels explaining concept of "equivalence"
-
-5. New planets in the order described in the table below.
-
 ### New planets
 
-1st review, add Hints, 2nd review, add Branches, 3rd review … done.  
-(Next: add story, test with students, add translations …)
+Status codes:
+
+A1. 1st review
+A2. add Hints
+A3. 2nd review
+A4. add Branches
+A5. 3rd review, merge
+
+B1. add story, German strings 
+B2. add English translations
+… 
 
 See folder Levels_inactive/v2
 
 | name/content                    | status                     | picture                        |
 | :------------------------------ | -------------------------- | ------------------------------ |
+| **grind**                       |                            |                                |
+| Espresso                        | B1                         |                                |
+|                                 |                            |                                |
 | **Analysis**                    |                            |                                |
-| Aquarium (bonuds & suprema)     | done                       |                                |
-| Shade (continuity)              | done                       |                                |
-| Slope (derivative)              | done                       | exists: snail on pipe          |
-| Cartan (filters)                | done                       |                                |
-| Smooth_take-off [^1]            | ready for 1st review       |                                |
+| Aquarium (bounds & suprema)     | A5                         |                                |
+| Shade (continuity)              | A5                         |                                |
+| Slope (derivative)              | A5                         | exists: snail on pipe          |
+| Cartan (filters)                | A5                         |                                |
+| Smooth_take-off [^1]            | A5                         |                                |
 |                                 |                            |                                |
 | **Linear Algebra**              |                            |                                |
-| Hamel (bump functions l.i.)     |
+| Hamel (bump functions l.i.)     |                            |                                |
 | Terrace (step functions l.i.)   | 2nd review                 | ?exists: mushrooms with flags? |
 | MatrixSpan                      | ready for 1st review       |                                |
 |                                 |                            |                                |
