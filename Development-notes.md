@@ -2,17 +2,15 @@
 
 Status codes:
 
-A1. 1st review
-A2. add Hints
-A3. 2nd review
-A4. add Branches
-A5. 3rd review, merge
+A1. 1st draft; ready for 1st review  
+A2. 2nd draft with hints Hints; ready for 2nd review 
+A3. 3rd draft with Hints and Branches; ready for 3rd review
+A4. reviewed & merge  
+  
+B1. add story, German strings  
+B2. add English translations  
+…  
 
-B1. add story, German strings 
-B2. add English translations
-… 
-
-See folder Levels_inactive/v2
 
 | name/content                    | status                     | picture                        |
 | :------------------------------ | -------------------------- | ------------------------------ |
@@ -20,23 +18,23 @@ See folder Levels_inactive/v2
 | Espresso                        | B1                         |                                |
 |                                 |                            |                                |
 | **Analysis**                    |                            |                                |
-| Aquarium (bounds & suprema)     | A5                         |                                |
-| Shade (continuity)              | A5                         |                                |
-| Slope (derivative)              | A5                         | exists: snail on pipe          |
-| Cartan (filters)                | A5                         |                                |
-| Smooth_take-off [^1]            | A5                         |                                |
+| Aquarium (bounds & suprema)     | A4                         |                                |
+| Shade (continuity)              | A4                         |                                |
+| Slope (derivative)              | A4                         | exists: snail on pipe          |
+| Cartan (filters)                | A4                         |                                |
+| Smooth_take-off [^1]            | A4                         |                                |
 |                                 |                            |                                |
 | **Linear Algebra**              |                            |                                |
 | Hamel (bump functions l.i.)     |                            |                                |
-| Terrace (step functions l.i.)   | 2nd review                 | ?exists: mushrooms with flags? |
-| MatrixSpan                      | ready for 1st review       |                                |
+| Terrace (step functions l.i.)   | A2                         | ?exists: mushrooms with flags? |
+| MatrixSpan                      | A1                         |                                |
 |                                 |                            |                                |
 | **Quotients**                   |                            |                                |
-| SymmSquare                      | ready for 1st review       |                                |
-| Quotient: Finset/iso = Nat      | ready for 1st review       |                                |
+| SymmSquare                      | A1                         |                                |
+| Quotient: Finset/iso = Nat      | A1                         |                                |
 |                                 |                            |                                |
 | **General**                     |                            |                                |
-| +  RealUncountable              | ready for 1st review       |                                |
+| +  RealUncountable              | A1                         |                                |
 |                                 |                            |                                |
 | **Possible future versions:**   |                            |                                |
 | +? FibresCard2                  | WIP (Hint and Branch)      |                                |
